@@ -57,6 +57,9 @@ If you prefer to build the application from source, you will need a C++ compiler
 - CMake
 - SQLite
 
+## Development Transparency
+This project was built through hands-on development, experimentation, debugging, and iterative problem-solving. AI tools, when used, served as supplementary assistance throughout the development process.
+
 ## License
 
 Distributed under the MIT License. See `LICENSE` for more information.
